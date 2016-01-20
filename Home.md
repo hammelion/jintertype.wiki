@@ -1,1 +1,1 @@
-Welcome to the jintertype wiki!
+[Read more about Interface Type Pattern](https://github.com/hammelion/jintertype/wiki/Interface-Type-Pattern)
