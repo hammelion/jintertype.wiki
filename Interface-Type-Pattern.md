@@ -7,7 +7,7 @@ Java 8 does not provide a clean and easy way to define custom variable types. In
 This pattern provides a way to define custom variable types with immutable state, compile-time type-safety and minimum required code to be implemented in each type class, using Java interfaces, instead of inheritance mechanism, and class generation.
 
 ## Design
-
+![](https://raw.githubusercontent.com/hammelion/jintertype/master/interface_type_pattern.png)
 ## Usage example
 ### Declaration
 
